@@ -43,7 +43,7 @@ html body .disabled-project-box:hover {
 
 #arrowText {
     position: absolute;
-    top: 41px;
+    top: 61px;
     left: 221px;
     font-weight: 700;
     transform: rotate(-19deg);
@@ -54,7 +54,7 @@ html body .disabled-project-box:hover {
     position: absolute;
     width: 72px;
     transform: rotate(169deg) scalex(-1);
-    top: 37px;
+    top: 57px;
     left: 143px;
 }
 
@@ -589,7 +589,7 @@ p.project-description-item-title {
     }
 
     #arrowText {
-        top: 91px;
+        top: 111px;
         left: 10px;
         font-weight: 700;
         transform: rotate(-19deg);
@@ -610,7 +610,7 @@ p.project-description-item-title {
         position: absolute;
         width: 72px;
         transform: rotate(169deg);
-        top: 50px;
+        top: 70px;
         left: 100px;
     }
     .background-white-icon {
