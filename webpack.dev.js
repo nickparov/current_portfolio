@@ -7,9 +7,16 @@ module.exports = merge(common, {
     devtool: "inline-source-map",
     plugins: [
         new HtmlWebpackPlugin({
-            title: "Output Management",
+            title: "Mykyta Portfolio",
             template: "src/index.html",
             filename: "index.html",
+            chunks: ["main"],
+        }),
+        new HtmlWebpackPlugin({
+            title: "Resumes | Mykyta Parovyi",
+            template: "src/resumes.html",
+            filename: "resumes.html",
+            chunks: ["resumes"],
         }),
     ],
 });

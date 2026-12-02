@@ -404,6 +404,100 @@ p.project-description-item-title {
     font-size: 3em;
 }
 
+.metric-value {
+    font-size: 1.15em;
+    font-weight: 700;
+    margin-top: 12px;
+}
+
+.metric-detail {
+    font-size: 0.85em;
+    opacity: 0.9;
+}
+
+/* Resume dropdown */
+.dropdown-menu {
+    border: 1px solid #2d62a8;
+    border-radius: 5px;
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus {
+    background-color: #86abdb;
+    color: white;
+}
+
+.btn-custom-mine.dropdown-toggle::after {
+    margin-left: 8px;
+}
+
+/* Career history timeline */
+.career-timeline {
+    position: relative;
+    padding-left: 28px;
+    border-left: 3px solid #86abdb;
+}
+
+.career-item {
+    position: relative;
+    padding-bottom: 48px;
+}
+
+.career-item:last-child {
+    padding-bottom: 0;
+}
+
+.career-item::before {
+    content: "";
+    position: absolute;
+    left: -37px;
+    top: 6px;
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background-color: #2d62a8;
+    border: 3px solid #86abdb;
+}
+
+.career-date {
+    color: #2d62a8;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.career-role {
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.career-context {
+    color: #555;
+    margin-bottom: 12px;
+}
+
+.career-bullets {
+    padding-left: 1.1rem;
+    margin-bottom: 0;
+}
+
+.career-bullets li {
+    margin-bottom: 6px;
+}
+
+/* All resumes page */
+.resumes-page {
+    min-height: 100vh;
+}
+
+.resumes-back-link {
+    font-weight: 700;
+}
+
+.resume-variant-block {
+    border-radius: 5px;
+    border-color: #2d62a8 !important;
+}
+
 /* Modal */
 .modal {
     display: none;

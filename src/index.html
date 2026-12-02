@@ -122,14 +122,41 @@
               href="mailto:nickparov@gmail.com"
               >Email <i class="bi bi-envelope"></i
             ></a>
-            <a
-              class="btn btn-custom-mine"
-              style="margin-left: 10px"
-              data-micromodal-trigger="modal-email"
-              id="resumeDownloadBtn"
-              href="./CV.pdf"
-              >CV <i class="bi bi-file-arrow-down"></i
-            ></a>
+            <div class="dropdown" style="margin-left: 10px">
+              <button
+                class="btn btn-custom-mine dropdown-toggle"
+                type="button"
+                id="resumeDropdown"
+                data-bs-toggle="dropdown"
+                aria-expanded="false"
+              >
+                Resume <i class="bi bi-file-arrow-down"></i>
+              </button>
+              <ul class="dropdown-menu" aria-labelledby="resumeDropdown">
+                <li>
+                  <a
+                    class="dropdown-item"
+                    href="./resumes/FullStack.pdf"
+                    download
+                    >Full-Stack (PDF)</a
+                  >
+                </li>
+                <li>
+                  <a
+                    class="dropdown-item"
+                    href="./resumes/Frontend.pdf"
+                    download
+                    >Frontend (PDF)</a
+                  >
+                </li>
+                <li><hr class="dropdown-divider" /></li>
+                <li>
+                  <a class="dropdown-item" href="resumes.html"
+                    >All resumes</a
+                  >
+                </li>
+              </ul>
+            </div>
             <img id="arrowPng" />
             <p id="arrowText">
               For Serious <br />
@@ -205,7 +232,7 @@
       >
         <h1 class="text-center"><b>Engineer Showcase</b></h1>
         <h4 class="text-center mt-1 mb-3">
-          I have <u>unique</u> experience in the following
+          Measured impact from recent production work
         </h4>
         <div class="content-categories-box-main mt-3">
           <div class="row mx-lg-5 px-lg-5">
@@ -213,25 +240,10 @@
               <div
                 class="d-flex justify-content-center flex-column align-items-center p-5 h-100"
               >
-                <i class="bi bi-window-sidebar icon-software-bar"></i>
-                <p class="mb-1 text-center">Web/Mobile<br />Applications</p>
-              </div>
-            </div>
-            <div class="col-lg-6 p-4 content-category-legend">
-              <div
-                class="d-flex justify-content-center flex-column align-items-center p-5 h-100"
-              >
-                <i class="bi bi-people-fill icon-software-bar"></i>
-                <p class="mb-1 text-center">Mentorship<br />and Consulting</p>
-              </div>
-            </div>
-            <div class="col-lg-6 p-4 content-category-legend">
-              <div
-                class="d-flex justify-content-center flex-column align-items-center p-5 h-100"
-              >
-                <i class="bi bi-graph-up-arrow icon-software-bar"></i>
-                <p class="mb-1 text-center">
-                  UI/UX driven<br />Performance Optimizations
+                <i class="bi bi-lightning-charge-fill icon-software-bar"></i>
+                <p class="mb-1 text-center metric-value">69% faster startup</p>
+                <p class="mb-0 text-center metric-detail">
+                  8s → 2.5s · Webpack to Vite
                 </p>
               </div>
             </div>
@@ -239,44 +251,38 @@
               <div
                 class="d-flex justify-content-center flex-column align-items-center p-5 h-100"
               >
-                <!-- <i class="bi bi-phone icon-software-bar"></i> -->
-                <i class="bi bi-tools icon-software-bar"></i>
-                <p class="mb-1 text-center">Tailored Business<br />Solutions</p>
+                <i class="bi bi-cpu-fill icon-software-bar"></i>
+                <p class="mb-1 text-center metric-value">62% less CPU</p>
+                <p class="mb-0 text-center metric-detail">
+                  2.6× speedup under profiled scenarios
+                </p>
+              </div>
+            </div>
+            <div class="col-lg-6 p-4 content-category-legend">
+              <div
+                class="d-flex justify-content-center flex-column align-items-center p-5 h-100"
+              >
+                <i class="bi bi-people-fill icon-software-bar"></i>
+                <p class="mb-1 text-center metric-value">15,000+ daily users</p>
+                <p class="mb-0 text-center metric-detail">
+                  ~100k messages/day platform
+                </p>
+              </div>
+            </div>
+            <div class="col-lg-6 p-4 content-category-legend">
+              <div
+                class="d-flex justify-content-center flex-column align-items-center p-5 h-100"
+              >
+                <i class="bi bi-hdd-network-fill icon-software-bar"></i>
+                <p class="mb-1 text-center metric-value">
+                  40% fewer redundant requests
+                </p>
+                <p class="mb-0 text-center metric-detail">
+                  Caching + request deduplication
+                </p>
               </div>
             </div>
           </div>
-          <!-- <div class="row">
-                        <div class="col-lg-4 p-4 content-category-legend">
-                            <div
-                                class="d-flex justify-content-center flex-column align-items-center p-5"
-                            >
-                                <i
-                                    class="bi bi-file-break icon-software-bar"
-                                ></i>
-                                <p class="mb-1 text-center">
-                                    Data Parsing and Processing
-                                </p>
-                            </div>
-                        </div>
-                        <div class="col-lg-4 p-4 content-category-legend">
-                            <div
-                                class="d-flex justify-content-center flex-column align-items-center p-5"
-                            >
-                                <i class="bi bi-columns icon-software-bar"></i>
-                                <p class="mb-1 text-center">
-                                    Server's Architecture Development
-                                </p>
-                            </div>
-                        </div>
-                        <div class="col-lg-4 p-4 content-category-legend">
-                            <div
-                                class="d-flex justify-content-center flex-column align-items-center p-5"
-                            >
-                                <i class="bi bi-hdd-rack icon-software-bar"></i>
-                                <p class="mb-1 text-center">API Development</p>
-                            </div>
-                        </div>
-                    </div> -->
         </div>
       </div>
 
@@ -329,18 +335,84 @@
         data-aos="fade-up"
       >
         <h1 class="text-center pb-2">
-          <b>Peek Into My Projects</b>
+          <b>Career History</b>
         </h1>
         <h5 class="text-center pb-5">
-          These are <u>some</u> of my publicly accessible projects <br />and a
-          couple of private ones
+          What I owned and delivered at each step
         </h5>
-        <div id="projects-list" class="row"></div>
-        <div class="proj-details_section text-center pt-4">
-          <p>
-            * For other interesting Things, Projects and Tools that I ever
-            created, contact me. *
-          </p>
+        <div class="career-timeline col-lg-10 mx-auto">
+          <div class="career-item">
+            <p class="career-date">Jan 2023 – Oct 2026</p>
+            <h4 class="career-role">
+              Software Engineer (Full-Stack) · Sun West Mortgage Company, Inc.
+            </h4>
+            <p class="career-context">
+              Remote · Enterprise fintech messaging platform · 15,000+ daily
+              users
+            </p>
+            <ul class="career-bullets">
+              <li>
+                Owned end-to-end feature delivery across frontend, APIs, and
+                production support on a ~100k messages/day platform.
+              </li>
+              <li>
+                Helped cut startup time 69% (8s → 2.5s) via Webpack-to-Vite
+                migration, code splitting, and performance work.
+              </li>
+              <li>
+                Redesigned 5+ real-time messaging workflows and mentored 6
+                engineers on React, accessibility, and performance practices.
+              </li>
+            </ul>
+          </div>
+          <div class="career-item">
+            <p class="career-date">May 2019 – Dec 2022</p>
+            <h4 class="career-role">
+              Software Engineer (Full-Stack) · University of Illinois Chicago
+            </h4>
+            <p class="career-context">
+              College of Engineering · Academic and administrative software ·
+              ~6,000 users across 6 departments
+            </p>
+            <ul class="career-bullets">
+              <li>
+                Built and maintained 5 full-stack applications, including
+                PHDEval, from requirements through deployment.
+              </li>
+              <li>
+                Digitized 10+ academic workflows and integrated Shibboleth SSO
+                across 3 user roles.
+              </li>
+              <li>
+                Mentored and onboarded 6+ engineers with documentation and
+                implementation guidance.
+              </li>
+            </ul>
+          </div>
+          <div class="career-item">
+            <p class="career-date">Jun 2017 – May 2019</p>
+            <h4 class="career-role">
+              Software Engineer (Full-Stack) · Independent Client Projects
+            </h4>
+            <p class="career-context">
+              Odessa, Ukraine · Custom business apps, CMS platforms, and
+              commercial web solutions
+            </p>
+            <ul class="career-bullets">
+              <li>
+                Independently delivered 4 commercial projects for 4 clients as
+                the sole engineer.
+              </li>
+              <li>
+                Built hospitality and travel apps (Shato, Aviapromo) reaching
+                ~1,000 users daily.
+              </li>
+              <li>
+                Developed a custom hotel CMS for rooms, pricing, content, and
+                email-based booking workflows.
+              </li>
+            </ul>
+          </div>
         </div>
       </div>
 

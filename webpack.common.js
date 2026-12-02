@@ -1,13 +1,16 @@
 const CopyPlugin = require("copy-webpack-plugin");
-const HtmlWebpackPlugin = require("html-webpack-plugin");
 const path = require("path");
 
 module.exports = {
-    entry: "./src/index.js",
+    entry: {
+        main: "./src/index.js",
+        resumes: "./src/resumes.js",
+    },
     plugins: [
         new CopyPlugin({
             patterns: [
                 { from: "src/favicons/favicon.ico", to: "favicon.ico" },
+                { from: "resumes", to: "resumes" },
             ],
         }),
     ],
@@ -15,7 +18,6 @@ module.exports = {
         filename: "[name].[contenthash].js",
         path: path.resolve(__dirname, "build"),
     },
-    // Common loaders here
     module: {
         rules: [
             {
